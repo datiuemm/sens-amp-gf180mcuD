@@ -25,7 +25,7 @@ C {code_shown.sym} 450 80 0 0 {name=tb only_toplevel=false value="
 
 VVDD VDD 0 DC \{VDD\}
 
-VBL  BL  0 DC 3.0
+VBL  BL  0 DC 3.25
 VBLB BLB 0 DC 3.3
 
 VSE SE 0 PULSE(0 3.3 10n 100p 100p 20n 40n)

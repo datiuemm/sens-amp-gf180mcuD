@@ -8,14 +8,11 @@ E {}
 N 70 -150 110 -150 {lab=#net1}
 N 0 20 260 20 {lab=#net2}
 N 130 20 130 70 {lab=#net2}
-N 30 -120 30 -70 {lab=#net1}
-N 0 -70 30 -70 {lab=#net1}
 N -0 -70 -0 -40 {lab=#net1}
 N 150 -120 150 -40 {lab=#net3}
 N 150 -40 260 -40 {lab=#net3}
 N 80 -150 80 -90 {lab=#net1}
 N 30 -90 80 -90 {lab=#net1}
-N 30 -200 30 -180 {lab=VDD}
 N 30 -200 150 -200 {lab=VDD}
 N 150 -200 150 -180 {lab=VDD}
 N -70 -10 -40 -10 {lab=BLB}
@@ -37,6 +34,11 @@ N 150 -110 370 -110 {lab=#net3}
 N 30 -150 70 -150 {lab=#net1}
 N 390 -190 390 -180 {lab=VDD}
 N 390 -40 390 -10 {lab=VSS}
+N -10 -200 30 -200 {lab=VDD}
+N -10 -200 -10 -180 {lab=VDD}
+N -10 -120 -10 -90 {lab=#net1}
+N -10 -90 30 -90 {lab=#net1}
+N -0 -90 -0 -70 {lab=#net1}
 C {symbols/nfet_03v3.sym} -20 -10 0 0 {name=M3
 L=0.3u
 W=0.85u
@@ -94,7 +96,7 @@ C {lab_pin.sym} -70 -150 0 0 {name=p9 sig_type=std_logic lab=VDD
 C {lab_pin.sym} 230 -160 1 0 {name=p10 sig_type=std_logic lab=VDD
 }
 C {inv.sym} 510 -110 0 0 {name=x1}
-C {symbols/pfet_03v3.sym} 10 -150 0 0 {name=M1
+C {symbols/pfet_03v3.sym} 10 -150 0 1 {name=M1
 L=0.3u
 W=1.7u
 nf=1
